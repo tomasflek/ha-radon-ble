@@ -55,6 +55,7 @@ class RadonData:
     """One reading of a device."""
 
     serial: str = ""
+    hardware: str = ""
     firmware: str = ""
     sensors: dict[str, Any] = dataclasses.field(default_factory=dict)
 
@@ -262,7 +263,7 @@ async def _radoneye_v2(client: BleakClient, data: RadonData, plus2: bool) -> Non
         if raw is not None and len(raw) >= 53:
             s["radon_peak"] = float(struct.unpack("<H", raw[51:53])[0])
             data.firmware = raw[22:30].decode("ascii", "ignore").strip("\x00 ")
-            data.serial = raw[16:21].decode("ascii", "ignore").strip("\x00 ")
+            data.hardware = raw[16:21].decode("ascii", "ignore").strip("\x00 ")
 
     raw = _first(await _request(client, uuid_read, uuid_write, _radoneye_frame(0x51), 8, 5), 0x51)
     _LOGGER.debug("RadonEye 0x51: %s", raw.hex() if raw else None)

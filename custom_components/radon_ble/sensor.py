@@ -97,6 +97,7 @@ class RadonSensor(CoordinatorEntity[RadonCoordinator], SensorEntity):
             manufacturer="Ecosense" if coordinator.flex else "FTLAB",
             model=model_name(coordinator.name_ble),
             serial_number=data.serial or None,
+            hw_version=data.hardware or None,
             sw_version=data.firmware or None,
         )
 
