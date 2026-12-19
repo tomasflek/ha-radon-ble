@@ -1,0 +1,22 @@
+{
+  "domain": "radon_ble",
+  "name": "Radon BLE (RadonEye, EcoQube Flex)",
+  "bluetooth": [
+    { "local_name": "FR:R*", "connectable": true },
+    { "local_name": "FR:H*", "connectable": true },
+    { "local_name": "FR:G*", "connectable": true },
+    { "local_name": "FR:I*", "connectable": true },
+    { "local_name": "FR:J*", "connectable": true },
+    { "local_name": "FR:K*", "connectable": true },
+    { "local_name": "FR:P*", "connectable": true }
+  ],
+  "codeowners": ["@tomasflek"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters", "recorder"],
+  "documentation": "https://github.com/tomasflek/ha-radon-ble",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/tomasflek/ha-radon-ble/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

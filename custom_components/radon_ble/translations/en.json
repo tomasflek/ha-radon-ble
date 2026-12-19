@@ -1,0 +1,19 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Choose a radon monitor. Home Assistant only reads from it.",
+        "data": { "address": "Device" }
+      },
+      "bluetooth_confirm": {
+        "description": "Add {name}? Home Assistant only reads from it."
+      }
+    },
+    "abort": {
+      "already_configured": "This device is already configured.",
+      "no_devices_found": "No RadonEye or EcoQube Flex found nearby.",
+      "not_supported": "This device is not supported."
+    }
+  }
+}

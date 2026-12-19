@@ -1,0 +1,19 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Vyberte radonový detektor. Home Assistant z něj jen čte.",
+        "data": { "address": "Zařízení" }
+      },
+      "bluetooth_confirm": {
+        "description": "Přidat {name}? Home Assistant z něj jen čte."
+      }
+    },
+    "abort": {
+      "already_configured": "Zařízení už je nastavené.",
+      "no_devices_found": "V dosahu není žádný RadonEye ani EcoQube Flex.",
+      "not_supported": "Toto zařízení není podporované."
+    }
+  }
+}
